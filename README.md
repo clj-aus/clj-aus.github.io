@@ -10,7 +10,7 @@ browser, since every path in it is relative.
 | File | What it is |
 |---|---|
 | `index.html` | The whole page, styles included |
-| `clj-aus-3-session.jpg` | Photo from the last session |
+| `photos/<date>/` | Photos from each session, in a folder named after its date, like `photos/2026-12-17/` |
 | `favicon.png`, `apple-touch-icon.png`, `icon.png` | Browser and home-screen icons |
 | `social-card.png` | Preview image when the link is shared |
 
@@ -19,8 +19,9 @@ browser, since every path in it is relative.
 Two blocks on the page change every month. "Next session" gets the date, the
 venue and the Meetup link once they're set. "Last session" gets the recap, a
 photo, and links to the code and to the session's folder in
-[`meetings`](https://github.com/clj-aus/meetings). Photos go in the repo root
-next to `index.html`, about 1600px wide so the page stays light.
+[`meetings`](https://github.com/clj-aus/meetings). Photos go in
+`photos/<date>/`, like `photos/2026-12-17/session.jpg`, about 1600px wide so the
+page stays light. Check them for anything private on a shared screen first.
 
 The org profile in [`.github`](https://github.com/clj-aus/.github) has its own
 "Next session" section, so update it at the same time.
