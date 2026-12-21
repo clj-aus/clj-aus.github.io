@@ -10,7 +10,7 @@ browser, since every path in it is relative.
 | File | What it is |
 |---|---|
 | `index.html` | The whole page, styles included |
-| `clj-aus-2-session.jpg` | Photo from the last session |
+| `clj-aus-3-session.jpg` | Photo from the last session |
 | `favicon.png`, `apple-touch-icon.png`, `icon.png` | Browser and home-screen icons |
 | `social-card.png` | Preview image when the link is shared |
 
