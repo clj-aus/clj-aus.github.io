@@ -23,6 +23,9 @@ photo, and links to the code and to the session's folder in
 `photos/<date>/`, like `photos/2026-12-17/session.jpg`, about 1600px wide so the
 page stays light. Check them for anything private on a shared screen first.
 
+Each photo is a linked `<img>` inside the `photos` block in "Last session". One
+photo fills the width, and two or more line up as a grid.
+
 The org profile in [`.github`](https://github.com/clj-aus/.github) has its own
 "Next session" section, so update it at the same time.
 

@@ -59,6 +59,11 @@ header{padding:96px 0 72px;text-align:center}
 .next.last p:last-child{margin-bottom:0}
 .next img{display:block;width:100%;height:auto;border-radius:4px;
   border:1px solid var(--line);margin:0 0 20px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:12px;margin:0 0 20px}
+.photos a{display:block}
+.photos img{margin:0}
+.photos a:not(:only-child) img{aspect-ratio:4/3;object-fit:cover}
 .cta{display:inline-block;background:var(--euc);color:#0B1A12;font-weight:600;
   font-size:.94rem;padding:11px 26px;border-radius:4px;text-decoration:none;
   transition:transform .12s,box-shadow .12s}
@@ -116,8 +121,11 @@ a{color:var(--euc)}
   <div class="kicker">Last session</div>
   <h2>clj-aus #3: ECA in a Clojure workflow, and the Jolt year in review</h2>
   <div class="when">Thursday 17 December 2026 &middot; Online</div>
-  <img src="photos/2026-12-17/session.jpg" width="1600" height="1382" loading="lazy"
-       alt="clj-aus #3 on Jitsi: five people on the call while Crispin Wellington shares his screen">
+  <div class="photos">
+    <a href="photos/2026-12-17/session.jpg">
+    <img src="photos/2026-12-17/session.jpg" width="1600" height="1382" loading="lazy"
+         alt="clj-aus #3 on Jitsi: five people on the call while Crispin Wellington shares his screen"></a>
+  </div>
   <p>Crispin Wellington joined from Perth and showed how he runs ECA, the Editor Code Assistant, from Emacs
   inside a sandbox, with a live Clojure REPL and cheap open models doing the everyday work.</p>
   <p><a href="https://youtu.be/iCezQcZykE4">Watch Crispin&rsquo;s talk</a> &middot;
